@@ -1,38 +1,20 @@
-# Quasar App (atelier-cinzia-bertolucci)
+# Atelier Cinzia Bertolucci
 
-## Install the dependencies
+Sito vetrina/portfolio _Quiet Luxury Artigianale_ trilingue (`IT / EN / RU`) + Dashboard Admin autonoma (`/admin`), costruito con **Quasar v2 (Vite)**, **Vue 3**, **TypeScript strict**, **Pinia**, **Firebase** e **Mock Mode locale automatica**.
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
-
-### Start the app in development mode (HMR, error reporting, etc.)
+## Requisiti & Comandi (`yarn`)
 
 ```bash
-quasar dev
+nvm use 22
+yarn install --ignore-engines
+yarn dev           # Avvio locale (Mock Mode automatica se .env.local è assente)
+yarn type-check    # Verifica TypeScript strict (vue-tsc --noEmit)
+yarn lint:check    # Verifica formattazione e lint (oxfmt + oxlint)
+yarn test          # Suite unit test Vitest
+yarn build         # Build SPA di produzione in dist/spa
 ```
 
-### Format & Lint the files
+## Flusso Branch & Deploy Automatico da Git
 
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
-
-```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
-```
-
-### Build the app for production
-
-```bash
-quasar build
-```
-
-### Customize the configuration
-
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
+- **`develop`:** branch di sviluppo quotidiano (protetto da `hooks/pre-commit-guard.sh` e `.github/workflows/ci.yml`).
+- **`main`:** branch di produzione (riceve solo merge validati da `develop`); ogni push su `main` esegue i Quality Gate e, una volta configurato il secret GitHub `FIREBASE_SERVICE_ACCOUNT_ATELIER`, effettua il deploy automatico su **Firebase Hosting** (`.github/workflows/firebase-deploy.yml`).

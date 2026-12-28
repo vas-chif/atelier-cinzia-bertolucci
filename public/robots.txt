@@ -1,0 +1,8 @@
+# Atelier Cinzia Bertolucci — Robots Policy
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+# Aggiornare l'URL in caso di dominio personalizzato
+Sitemap: https://atelier-cinzia-bertolucci.web.app/sitemap.xml

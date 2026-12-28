@@ -1,0 +1,32 @@
+// ============================================================================
+// Atelier Cinzia Bertolucci — Tipografia
+// @author Vasile Chifeac
+// ============================================================================
+
+@import "tokens";
+
+$font-display: "Cormorant Garamond", serif;
+$font-body: "Plus Jakarta Sans", sans-serif;
+
+// --- Scale tipografica display (editoriali) ---
+$atelier-display-1: clamp(2.5rem, 6vw, 4.5rem); // Hero titoli
+$atelier-display-2: clamp(1.75rem, 4vw, 3rem); // Section headings
+$atelier-display-3: clamp(1.25rem, 3vw, 2rem); // Card titles
+
+// --- Scale tipografica corpo (UI) ---
+$atelier-body-lg: 1.125rem; // 18px
+$atelier-body: 1rem; // 16px
+$atelier-body-sm: 0.875rem; // 14px
+$atelier-caption: 0.75rem; // 12px
+
+// --- Font weights ---
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+
+// --- Line height ---
+$lh-tight: 1.2;
+$lh-base: 1.5;
+$lh-relaxed: 1.75;
+
+/*end _typography.scss*/

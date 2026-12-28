@@ -1,0 +1,167 @@
+// ============================================================================
+// Atelier Cinzia Bertolucci — Cloud Firestore Security Rules (v2)
+// Zero-Trust, Least Privilege, Zero-Cost Admin Claim Check (no get()/exists())
+// @author Vasile Chifeac
+// ============================================================================
+//
+// ============================================================================
+// Assumed Data Model
+// ============================================================================
+//
+// Collection: products/{productId}
+//   Public read (showcase catalog), Admin-only write.
+//   Fields: title (LocalizedText), slug (string), description (LocalizedText),
+//     shortDescription (LocalizedText), category (string), status (enum),
+//     coverImageUrl (string), gallery (list), materials (LocalizedText),
+//     optional dimensions/price/isOnSale/salePrice/currency/inStock/featured/
+//     isUniquePiece/tags/createdBy/createdAt/updatedAt.
+//
+// Collection: categories/{categoryId}
+//   Public read, Admin-only write.
+//   Fields: name (LocalizedText), slug (string), optional description/order.
+//
+// Collection: blogPosts/{postId}
+//   Public read (Journal), Admin-only write.
+//   Fields: title (LocalizedText), slug (string), excerpt (LocalizedText),
+//     content (LocalizedText), coverImageUrl (string), published (bool),
+//     optional gallery/tags/publishedAt/author/createdAt/updatedAt.
+//
+// Collection: settings/{docId}
+//   Public read (SiteSettings with fail-closed portfolio_private defaults),
+//   Admin-only write.
+//   Fields: siteName, tagline, businessMode, vatNumber (optional),
+//     showPublicPrices, showPublicPromotions, showAdminFooterLink,
+//     contact, channels, social, hero, about, promoBanner,
+//     footerDisclaimer, privacyPolicyUrl, cookiePolicyUrl, currency.
+//
+// Collection: messages/{messageId}
+//   Public validated create (contact form submissions containing PII),
+//   Admin-only read, update, and delete (strict PII protection).
+//   Fields:
+//     - name: string (required, 1..120 chars)
+//     - email: string (required, 5..200 chars, valid email format)
+//     - message: string (required, 1..2000 chars)
+//     - sentAt: string (required, 10..40 chars, ISO 8601 timestamp string)
+//     - read: bool (required, must be false on create)
+//     - archived: bool (required, must be false on create)
+//     - productSlug: string (optional, 0..160 chars)
+//     - lang: string (optional, enum: 'it' | 'en' | 'ru')
+//
+// All other collections and subcollections are explicitly denied by default.
+// ============================================================================
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ========================================================================
+    // Helper Functions
+    // ========================================================================
+
+    // Verify Admin privilege strictly via Firebase Auth JWT Custom Claim.
+    // NEVER uses get() or exists() to guarantee zero extra Firestore reads.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Verify the document contains only whitelisted keys (prevents schema pollution).
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    // Verify all mandatory keys are present.
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    // Validate bounded string length (prevents DoS / 1MB payload exhaustion).
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    // Validate email format and length bounds.
+    function isValidEmail(email) {
+      return email is string &&
+        email.size() >= 5 &&
+        email.size() <= 200 &&
+        email.matches('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$');
+    }
+
+    // ========================================================================
+    // Domain Validators
+    // ========================================================================
+
+    // Strict schema, type, size, and initial-state validator for public
+    // contact form submissions to `messages/{messageId}`.
+    function isValidPublicMessage(data) {
+      return hasOnlyAllowedFields(data, [
+          'name',
+          'email',
+          'message',
+          'productSlug',
+          'lang',
+          'sentAt',
+          'read',
+          'archived'
+        ]) &&
+        hasRequiredFields(data, [
+          'name',
+          'email',
+          'message',
+          'sentAt',
+          'read',
+          'archived'
+        ]) &&
+        isValidString(data.name, 1, 120) &&
+        isValidEmail(data.email) &&
+        isValidString(data.message, 1, 2000) &&
+        isValidString(data.sentAt, 10, 40) &&
+        data.read is bool && data.read == false &&
+        data.archived is bool && data.archived == false &&
+        (!('productSlug' in data) || (data.productSlug is string && data.productSlug.size() <= 160)) &&
+        (!('lang' in data) || (data.lang is string && data.lang in ['it', 'en', 'ru']));
+    }
+
+    // ========================================================================
+    // Whitelisted Public-Read / Admin-Write Collections
+    // ========================================================================
+
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /blogPosts/{postId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /settings/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ========================================================================
+    // Contact Messages (Validated Public Create / Admin-Only Read-Update-Delete)
+    // ========================================================================
+
+    match /messages/{messageId} {
+      allow create: if isValidPublicMessage(request.resource.data);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // ========================================================================
+    // Explicit Default Deny (Zero-Trust Fallback)
+    // ========================================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

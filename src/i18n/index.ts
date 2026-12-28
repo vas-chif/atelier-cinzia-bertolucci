@@ -1,5 +1,9 @@
-import enUS from "./en-US";
+import it from "./locales/it.json";
+import en from "./locales/en.json";
+import ru from "./locales/ru.json";
 
 export default {
-  "en-US": enUS
+  it,
+  en,
+  ru
 };

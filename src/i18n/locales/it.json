@@ -1,0 +1,322 @@
+{
+  "appName": "Atelier Cinzia Bertolucci",
+  "tagline": "Creazioni artigianali fatte a mano — Vetrina e portfolio personale",
+  "nav": {
+    "home": "Home",
+    "collection": "Collezione",
+    "journal": "Journal",
+    "about": "Chi Sono",
+    "contact": "Contatti",
+    "admin": "Admin",
+    "login": "Accedi",
+    "logout": "Esci",
+    "menu": "Apri menu"
+  },
+  "common": {
+    "readMore": "Leggi di più",
+    "readLess": "Leggi di meno",
+    "requestInfo": "Richiedi informazioni",
+    "contactViaEmail": "Richiedi via Email",
+    "contactViaWhatsApp": "Richiedi informazioni su WhatsApp",
+    "available": "Disponibile",
+    "onOrder": "Su Ordinazione",
+    "exhibitionOnly": "Solo Esposizione",
+    "soldOut": "Esaurito",
+    "backToHome": "Torna alla Home",
+    "backToJournal": "Torna al Journal",
+    "viewCollection": "Esplora tutta la Collezione",
+    "viewAllArticles": "Leggi tutti gli articoli",
+    "language": "Lingua",
+    "submit": "Invia",
+    "sending": "Invio in corso...",
+    "success": "Messaggio inviato con successo. Ti risponderò al più presto.",
+    "error": "Si è verificato un errore durante l'invio. Riprova.",
+    "required": "Campo obbligatorio",
+    "invalidEmail": "Inserisci un indirizzo email valido",
+    "privacyRequired": "È necessario accettare la Privacy Policy prima di inviare.",
+    "close": "Chiudi",
+    "materials": "Materiali",
+    "dimensions": "Dimensioni",
+    "status": "Stato",
+    "allStatuses": "Tutti gli stati",
+    "zoomHint": "Clicca sull'immagine per ingrandire",
+    "zoomClose": "Riduci immagine",
+    "vatLabel": "P.IVA"
+  },
+  "home": {
+    "heroEyebrow": "Fatto a Mano in Italia",
+    "heroTitle": "Atelier Cinzia Bertolucci",
+    "heroSubtitle": "Borse e creazioni artigianali nate dal tempo lento, dalla materia scelta e dalla cura di ogni singola cucitura.",
+    "heroCta": "Scopri la Collezione",
+    "heroSecondaryCta": "Contattami",
+    "featuredEyebrow": "Selezione dell'Atelier",
+    "featuredTitle": "Ultime Creazioni",
+    "featuredSubtitle": "Pezzi unici firmati Cinzia Bertolucci",
+    "aboutEyebrow": "La Mano & La Materia",
+    "aboutTitle": "Chi Sono",
+    "aboutText": "Ogni creazione nasce dalla scelta silenziosa della materia e dal rispetto del lavoro fatto a mano. Pelle conciata al vegetale, filati naturali cerati e cuciture eseguite con pazienza danno vita a borse ed oggetti pensati per accompagnare il tempo senza seguire mode passeggere.",
+    "aboutTextSecondary": "L'atelier è uno spazio di ricerca creativa personale: ogni pezzo porta la firma di un gesto unico, dall'idea iniziale sul tavolo da taglio fino all'ultima rifinitura dei bordi.",
+    "aboutPillar1": "Pezzi Unici & Piccole Serie",
+    "aboutPillar2": "Pellami e Filati Selezionati",
+    "aboutPillar3": "Lavorazione Interamente a Mano",
+    "journalEyebrow": "Storie & Ispirazioni",
+    "journalTitle": "Journal",
+    "journalSubtitle": "Note dall'atelier e racconti dietro le creazioni",
+    "contactEyebrow": "Dialogo Diretto",
+    "contactTitle": "Contatti",
+    "contactText": "Desideri maggiori informazioni su una creazione o raccontarmi un'idea personalizzata? Scrivimi tramite il modulo o direttamente su WhatsApp."
+  },
+  "collection": {
+    "title": "Collezione",
+    "subtitle": "Esplora le creazioni artigianali di Atelier Cinzia Bertolucci",
+    "filterAll": "Tutte",
+    "filterBags": "Borse",
+    "filterAccessories": "Accessori",
+    "filterOther": "Altro",
+    "searchPlaceholder": "Cerca per nome o materiale...",
+    "noResults": "Nessuna creazione corrisponde ai filtri selezionati.",
+    "resetFilters": "Ripristina filtri",
+    "cta": "Richiedi informazioni su questa opera",
+    "galleryCount": "{current} / {total}"
+  },
+  "blog": {
+    "title": "Journal",
+    "subtitle": "Note, materiali e racconti dall'atelier",
+    "readMore": "Leggi l'articolo",
+    "noPosts": "Nessun articolo disponibile al momento.",
+    "notFound": "Articolo non trovato."
+  },
+  "contact": {
+    "title": "Contatti",
+    "subtitle": "Scrivimi per informazioni o richieste personalizzate",
+    "nameLabel": "Nome",
+    "emailLabel": "Email",
+    "messageLabel": "Messaggio",
+    "productLabel": "Riferimento opera (opzionale)",
+    "privacyCheckbox": "Ho letto l'informativa e accetto il trattamento dei dati ai sensi della Privacy Policy",
+    "privacyLink": "Privacy Policy",
+    "submit": "Invia Richiesta",
+    "whatsappIntro": "Preferisci un contatto immediato? Scrivimi su WhatsApp:",
+    "whatsappDefault": "Buongiorno Cinzia, vorrei maggiori informazioni sulle creazioni dell'Atelier Cinzia Bertolucci.",
+    "whatsappProduct": "Buongiorno Cinzia, vorrei ricevere informazioni sulla creazione \"{title}\" (rif. {slug})."
+  },
+  "channels": {
+    "email": "Email"
+  },
+  "footer": {
+    "disclaimer": "Sito vetrina e portfolio personale dedicato alle creazioni artigianali di Cinzia Bertolucci. Il sito ha finalità esclusivamente espositive e non effettua commercio elettronico né vendita diretta online.",
+    "privacyPolicy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "copyright": "© {year} Cinzia Bertolucci",
+    "followUs": "Canali dell'Atelier",
+    "navigation": "Esplora",
+    "adminArea": "Area Riservata"
+  },
+  "adminLogin": {
+    "eyebrow": "Accesso Riservato",
+    "title": "Area Gestione Atelier",
+    "subtitle": "Sezione riservata a Cinzia Bertolucci per la gestione di collezioni, Journal, sezione Chi Sono e canali dell'atelier.",
+    "phaseNotice": "La Dashboard Admin completa (Fase 3) è in preparazione. L'accesso in produzione sarà protetto da Firebase Authentication con verifica JWT Custom Claim.",
+    "backToSite": "Torna al Sito Pubblico"
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Panoramica",
+      "products": "Creazioni",
+      "blog": "Journal",
+      "settings": "Impostazioni",
+      "messages": "Messaggi"
+    },
+    "badges": {
+      "mockMode": "Modalità Demo Locale",
+      "firebaseLive": "Firebase Live",
+      "portfolioPrivate": "Portfolio Privato — Senza P.IVA",
+      "commercialVat": "Attività con P.IVA"
+    },
+    "actions": {
+      "goToSite": "Vai al Sito Pubblico"
+    },
+    "login": {
+      "passwordLabel": "Password",
+      "demoBanner": "Firebase non configurato: puoi testare subito l'Area Riservata in locale.",
+      "demoCta": "Accedi in Modalità Demo",
+      "timeoutNotice": "Sessione chiusa automaticamente dopo 15 minuti di inattività.",
+      "errors": {
+        "invalidCredentials": "Credenziali non valide. Verifica email e password.",
+        "notAdmin": "Account non autorizzato all'Area Riservata (claim admin assente)."
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Atelier Cinzia Bertolucci",
+      "title": "Dashboard di Gestione",
+      "kpiProducts": "Creazioni in Catalogo",
+      "kpiBlog": "Articoli Journal",
+      "kpiMessages": "Richieste Ricevute",
+      "kpiBusinessMode": "Regime Attivo",
+      "quickActionsTitle": "Accesso Rapido Sezioni"
+    },
+    "placeholder": {
+      "description": "Questa sezione operativa sarà completata nello step {task}. La navigazione e la protezione di sicurezza sono già attive.",
+      "backToDashboard": "Torna alla Panoramica"
+    },
+    "products": {
+      "newCreation": "Nuova Creazione",
+      "privateLegalNotice": "Modalità Portfolio Privato (senza P.IVA): prezzi e promozioni salvati qui restano strettamente interni e non compaiono mai sul sito pubblico.",
+      "notifyCreated": "Creazione aggiunta e sincronizzata con la vetrina.",
+      "notifyUpdated": "Creazione aggiornata con successo.",
+      "notifyDuplicated": "Creazione duplicata con successo.",
+      "notifyDeleted": "Creazione eliminata definitivamente.",
+      "deleteConfirmTitle": "Elimina creazione",
+      "deleteConfirmMessage": "Vuoi eliminare definitivamente \"{title}\"?",
+      "card": {
+        "uniquePiece": "Pezzo Unico",
+        "featured": "In Evidenza in Home",
+        "internalPromo": "Promo Interna",
+        "internalOnly": "Solo uso interno",
+        "edit": "Modifica",
+        "duplicate": "Duplica",
+        "delete": "Elimina"
+      },
+      "form": {
+        "createTitle": "Nuova Creazione",
+        "editTitle": "Modifica Creazione",
+        "nameLabel": "Nome creazione",
+        "shortDescLabel": "Descrizione breve",
+        "descLabel": "Descrizione completa",
+        "categoryLabel": "Categoria",
+        "tagsLabel": "Tag (separati da virgola)",
+        "priceLabel": "Prezzo di riferimento",
+        "salePriceLabel": "Prezzo promo interno",
+        "internalPricesHint": "Uso esclusivamente interno (nascosto al pubblico in Portfolio Privato).",
+        "publicPricesHint": "Visibile al pubblico secondo le impostazioni commerciali attive.",
+        "saveCta": "Salva Creazione"
+      },
+      "gallery": {
+        "title": "Galleria Multi-Foto",
+        "hint": "Compressione automatica WebP/JPEG (max 10 MB per foto).",
+        "addPhotos": "Aggiungi Foto",
+        "empty": "Nessuna foto caricata. Aggiungi una o più immagini.",
+        "coverBadge": "Copertina",
+        "setCover": "Imposta come copertina",
+        "altLabel": "Descrizione immagine (alt)",
+        "errMime": "Formato non supportato: carica solo JPEG, PNG o WebP.",
+        "errSize": "Immagine troppo pesante: limite massimo 10 MB.",
+        "errGeneric": "Errore durante il caricamento dell'immagine."
+      },
+      "ai": {
+        "title": "Assistente AI Atelier",
+        "demoBadge": "Simulazione Locale",
+        "notesLabel": "Appunti veloci in italiano",
+        "notesPlaceholder": "Es. Borsa a tracolla in pelle vegetale verde smeraldo, cucita a mano...",
+        "generateSheetCta": "✨ Genera scheda & Traduci (IT/EN/RU)",
+        "generatePromoCta": "📣 Crea testo Promo",
+        "sheetReady": "Scheda trilingue IT/EN/RU popolata nei 3 tab.",
+        "copy": "Copia testo",
+        "copied": "Testo copiato negli appunti."
+      }
+    },
+    "blog": {
+      "newArticle": "Nuovo Articolo",
+      "searchPlaceholder": "Cerca articolo...",
+      "filterPublished": "Pubblicati",
+      "filterDrafts": "Bozze",
+      "statusPublished": "Pubblicato",
+      "statusDraft": "Bozza",
+      "notifyCreated": "Articolo pubblicato e sincronizzato con il Journal.",
+      "notifyUpdated": "Articolo aggiornato con successo.",
+      "notifyDeleted": "Articolo eliminato definitivamente.",
+      "deleteConfirmTitle": "Elimina articolo",
+      "deleteConfirmMessage": "Vuoi eliminare definitivamente \"{title}\"?",
+      "form": {
+        "createTitle": "Nuovo Articolo Journal",
+        "editTitle": "Modifica Articolo Journal",
+        "uploadCover": "Carica foto di copertina",
+        "titleLabel": "Titolo articolo",
+        "excerptLabel": "Estratto breve",
+        "contentLabel": "Contenuto completo",
+        "saveCta": "Salva Articolo"
+      }
+    },
+    "settings": {
+      "saveCta": "Salva Impostazioni",
+      "notifySaved": "Impostazioni salvate e sincronizzate con il sito pubblico.",
+      "content": {
+        "title": "Hero & Sezione Chi Sono",
+        "subtitle": "Personalizza i testi editoriali in IT/EN/RU e le immagini dell'atelier.",
+        "heroTitle": "Titolo Hero",
+        "heroSubtitle": "Sottotitolo Hero",
+        "heroImageCta": "Carica immagine Hero",
+        "aboutTitle": "Titolo Chi Sono",
+        "aboutBody": "Testo Chi Sono (creatività e artigianalità)",
+        "aboutImageCta": "Carica foto Chi Sono",
+        "removeImage": "Rimuovi immagine"
+      },
+      "channels": {
+        "title": "Canali dell'Atelier (Sincronizzati 1:1)",
+        "subtitle": "Attiva o nascondi i canali: ogni modifica si riflette automaticamente in Contatti e nel Footer.",
+        "showAdminFooterLink": "Mostra il link discreto \"Area Riservata\" nel Footer"
+      },
+      "legal": {
+        "title": "Regime & Modalità Legale",
+        "subtitle": "Gestisci la modalità espositiva del sito nel rispetto della normativa italiana ed europea.",
+        "privateNotice": "Modalità Portfolio Privato attiva (senza P.IVA): prezzi, sconti e barra promozioni restano disabilitati sul sito pubblico e nel footer compare il disclaimer espositivo obbligatorio.",
+        "vatLabel": "Partita IVA",
+        "vatHint": "Inserisci la Partita IVA reale per sbloccare le opzioni commerciali.",
+        "vatRequiredWarning": "Inserisci una Partita IVA valida per attivare prezzi e promozioni pubbliche.",
+        "showPrices": "Mostra prezzi in pubblico",
+        "showPromotions": "Mostra promozioni e sconti in pubblico",
+        "enableBanner": "Attiva barra promozionale globale",
+        "bannerTextLabel": "Testo barra promozionale"
+      }
+    },
+    "messages": {
+      "filterAll": "Tutti",
+      "filterUnread": "Non letti",
+      "filterArchived": "Archiviati",
+      "empty": "Nessun messaggio in questa vista.",
+      "badgeUnread": "Nuovo",
+      "replyEmail": "Rispondi via Email",
+      "markRead": "Segna letto",
+      "markUnread": "Segna non letto",
+      "archive": "Archivia",
+      "unarchive": "Ripristina",
+      "deleteTitle": "Elimina messaggio",
+      "deleteConfirm": "Vuoi eliminare definitivamente il messaggio di {name}?",
+      "notifyDeleted": "Messaggio eliminato."
+    }
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "privacyIntro": "Informativa sul trattamento dei dati personali resa ai sensi dell'Art. 13 del Regolamento (UE) 2016/679 (GDPR).",
+    "privacyControllerTitle": "1. Titolare del Trattamento",
+    "privacyControllerBody": "Il Titolare del trattamento è Cinzia Bertolucci (Atelier Cinzia Bertolucci), contattabile all'indirizzo email indicato nella sezione Contatti.",
+    "privacyPurposeTitle": "2. Finalità e Base Giuridica (Art. 6 GDPR)",
+    "privacyPurposeBody": "I dati volontariamente inseriti nel modulo contatti (nome, indirizzo email, messaggio ed eventuale riferimento a una creazione) sono trattati esclusivamente per rispondere alle richieste informative dell'utente (Art. 6, par. 1, lett. b GDPR). Non vengono inviati messaggi promozionali né ceduti dati a terzi per finalità di marketing.",
+    "privacyRecipientsTitle": "3. Responsabili Esterni e Conservazione (Art. 28 GDPR)",
+    "privacyRecipientsBody": "Per il funzionamento tecnico del sito e l'inoltro dei messaggi vengono utilizzati servizi cloud conformi (Google Firebase per l'infrastruttura dati ed EmailJS per il recapito delle email). I dati sono conservati per il tempo strettamente necessario a gestire la corrispondenza (massimo 24 mesi).",
+    "privacyRightsTitle": "4. Diritti dell'Interessato (Artt. 15-22 GDPR)",
+    "privacyRightsBody": "In qualsiasi momento puoi richiedere l'accesso, la rettifica, la cancellazione o la limitazione del trattamento dei tuoi dati scrivendo all'indirizzo email dell'atelier.",
+    "cookieTitle": "Cookie Policy",
+    "cookieIntro": "Informativa sull'utilizzo di cookie e strumenti di archiviazione locale ai sensi della Direttiva ePrivacy e delle Linee Guida del Garante.",
+    "cookieTechTitle": "1. Strumenti Tecnici Strettamente Necessari",
+    "cookieTechBody": "Questo sito non utilizza cookie di profilazione pubblicitaria né sistemi di tracciamento marketing di terze parti. Utilizza esclusivamente la memoria locale del browser (localStorage con prefisso tecnico atelier_cb_*) per ricordare la lingua scelta (IT/EN/RU) e ottimizzare il caricamento del catalogo.",
+    "cookieThirdPartyTitle": "2. Servizi Esterni su Iniziativa dell'Utente",
+    "cookieThirdPartyBody": "Il sito include link esterni verso WhatsApp, Instagram o Facebook: cliccando volontariamente su tali collegamenti l'utente accede a piattaforme terze soggette alle rispettive informative privacy.",
+    "cookieManageTitle": "3. Gestione delle Preferenze",
+    "cookieManageBody": "Puoi cancellare o disabilitare in qualsiasi momento la memoria locale tramite le impostazioni del tuo browser."
+  },
+  "seo": {
+    "homeTitle": "Creazioni Artigianali Fatte a Mano",
+    "homeDescription": "Atelier Cinzia Bertolucci: vetrina e portfolio personale dedicato a borse e creazioni artigianali italiane fatte a mano.",
+    "collectionTitle": "Collezione",
+    "collectionDescription": "Esplora la collezione di borse e accessori fatti a mano firmati Atelier Cinzia Bertolucci.",
+    "blogTitle": "Journal",
+    "blogDescription": "Note dall'atelier, materiali naturali e storie dietro le creazioni di Cinzia Bertolucci.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "Informativa sul trattamento dei dati personali ai sensi dell'Art. 13 GDPR per Atelier Cinzia Bertolucci.",
+    "cookieTitle": "Cookie Policy",
+    "cookieDescription": "Informativa sull'utilizzo dello storage tecnico e dei cookie di Atelier Cinzia Bertolucci.",
+    "adminTitle": "Area Riservata",
+    "adminDescription": "Area di gestione privata riservata ad Atelier Cinzia Bertolucci."
+  }
+}

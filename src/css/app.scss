@@ -1,1 +1,114 @@
-// app global css
+// ============================================================================
+// Atelier Cinzia Bertolucci — App Global Styles
+// @author Vasile Chifeac
+// ============================================================================
+
+@import "@/assets/scss/tokens";
+@import "@/assets/scss/typography";
+
+body {
+  background-color: $atelier-ivory-warm;
+  color: $atelier-graphite;
+  font-family: $font-body;
+  line-height: $lh-base;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: $font-display;
+  font-weight: $fw-semibold;
+  color: $atelier-emerald-deep;
+  line-height: $lh-tight;
+  margin-top: 0;
+}
+
+a {
+  color: $atelier-emerald-deep;
+  text-decoration: none;
+  transition: color $atelier-transition-base;
+
+  &:hover {
+    color: $atelier-champagne-gold;
+  }
+}
+
+/* Utility classe Quiet Luxury */
+.atelier-section {
+  padding: $spacer-xl 0;
+  position: relative;
+}
+
+.atelier-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacer-md;
+}
+
+.atelier-btn-primary {
+  background-color: $atelier-emerald-deep;
+  color: $atelier-card-white;
+  border: none;
+  border-radius: $atelier-border-radius-full;
+  padding: $spacer-sm $spacer-lg;
+  font-family: $font-body;
+  font-weight: $fw-medium;
+  font-size: $atelier-body;
+  cursor: pointer;
+  transition: all $atelier-transition-base;
+
+  &:hover {
+    background-color: $atelier-emerald-dark;
+    color: $atelier-card-white;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $atelier-champagne-gold;
+    outline-offset: 2px;
+  }
+}
+
+.atelier-btn-outline {
+  background-color: transparent;
+  color: $atelier-emerald-deep;
+  border: $atelier-border-width solid $atelier-emerald-deep;
+  border-radius: $atelier-border-radius-full;
+  padding: $spacer-sm $spacer-lg;
+  font-family: $font-body;
+  font-weight: $fw-medium;
+  font-size: $atelier-body;
+  cursor: pointer;
+  transition: all $atelier-transition-base;
+
+  &:hover {
+    background-color: $atelier-emerald-deep;
+    color: $atelier-card-white;
+  }
+}
+
+.atelier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacer-xs;
+  padding: $spacer-xs $spacer-sm;
+  border-radius: $atelier-border-radius-full;
+  font-family: $font-body;
+  font-size: $atelier-caption;
+  font-weight: $fw-medium;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/*end app.scss*/

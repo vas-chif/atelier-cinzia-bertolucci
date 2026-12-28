@@ -1,0 +1,322 @@
+{
+  "appName": "Atelier Cinzia Bertolucci",
+  "tagline": "Handmade artisan creations — Showcase and personal portfolio",
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "journal": "Journal",
+    "about": "About",
+    "contact": "Contact",
+    "admin": "Admin",
+    "login": "Login",
+    "logout": "Logout",
+    "menu": "Open menu"
+  },
+  "common": {
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "requestInfo": "Request information",
+    "contactViaEmail": "Request via Email",
+    "contactViaWhatsApp": "Request information on WhatsApp",
+    "available": "Available",
+    "onOrder": "Made to Order",
+    "exhibitionOnly": "Exhibition Only",
+    "soldOut": "Sold Out",
+    "backToHome": "Back to Home",
+    "backToJournal": "Back to Journal",
+    "viewCollection": "Explore Full Collection",
+    "viewAllArticles": "Read All Articles",
+    "language": "Language",
+    "submit": "Send",
+    "sending": "Sending...",
+    "success": "Message sent successfully. I will reply as soon as possible.",
+    "error": "An error occurred while sending. Please try again.",
+    "required": "Required field",
+    "invalidEmail": "Please enter a valid email address",
+    "privacyRequired": "Please accept the Privacy Policy before sending.",
+    "close": "Close",
+    "materials": "Materials",
+    "dimensions": "Dimensions",
+    "status": "Status",
+    "allStatuses": "All statuses",
+    "zoomHint": "Click image to zoom",
+    "zoomClose": "Close zoom",
+    "vatLabel": "VAT"
+  },
+  "home": {
+    "heroEyebrow": "Handmade in Italy",
+    "heroTitle": "Atelier Cinzia Bertolucci",
+    "heroSubtitle": "Handcrafted bags and artisan creations born from unhurried time, carefully chosen materials, and meticulous hand stitching.",
+    "heroCta": "Discover the Collection",
+    "heroSecondaryCta": "Contact Me",
+    "featuredEyebrow": "Atelier Selection",
+    "featuredTitle": "Latest Creations",
+    "featuredSubtitle": "Unique pieces signed by Cinzia Bertolucci",
+    "aboutEyebrow": "The Hand & The Material",
+    "aboutTitle": "About",
+    "aboutText": "Every creation begins with the quiet selection of materials and deep respect for handmade craft. Vegetable-tanned leather, natural waxed threads, and patient stitches give life to bags and objects designed to age gracefully beyond fleeting trends.",
+    "aboutTextSecondary": "The atelier is a personal creative studio: each piece carries the signature of a singular gesture, from the first cut on the workbench to the final hand-finished edge.",
+    "aboutPillar1": "One-of-a-Kind & Small Editions",
+    "aboutPillar2": "Selected Leathers & Natural Threads",
+    "aboutPillar3": "Crafted Entirely by Hand",
+    "journalEyebrow": "Stories & Inspirations",
+    "journalTitle": "Journal",
+    "journalSubtitle": "Notes from the atelier and stories behind the creations",
+    "contactEyebrow": "Direct Dialogue",
+    "contactTitle": "Contact",
+    "contactText": "Would you like more information about a creation or to share a bespoke idea? Write to me using the form or directly on WhatsApp."
+  },
+  "collection": {
+    "title": "Collection",
+    "subtitle": "Explore the handmade creations of Atelier Cinzia Bertolucci",
+    "filterAll": "All",
+    "filterBags": "Bags",
+    "filterAccessories": "Accessories",
+    "filterOther": "Other",
+    "searchPlaceholder": "Search by name or material...",
+    "noResults": "No creations match the selected filters.",
+    "resetFilters": "Reset filters",
+    "cta": "Request information about this piece",
+    "galleryCount": "{current} / {total}"
+  },
+  "blog": {
+    "title": "Journal",
+    "subtitle": "Notes, materials, and stories from the atelier",
+    "readMore": "Read the article",
+    "noPosts": "No articles available at the moment.",
+    "notFound": "Article not found."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Write to me for information or custom requests",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "productLabel": "Reference piece (optional)",
+    "privacyCheckbox": "I have read and accept the processing of personal data under the Privacy Policy",
+    "privacyLink": "Privacy Policy",
+    "submit": "Send Request",
+    "whatsappIntro": "Prefer direct messaging? Reach me on WhatsApp:",
+    "whatsappDefault": "Hello Cinzia, I would like more information about the creations of Atelier Cinzia Bertolucci.",
+    "whatsappProduct": "Hello Cinzia, I would like information about the creation \"{title}\" (ref. {slug})."
+  },
+  "channels": {
+    "email": "Email"
+  },
+  "footer": {
+    "disclaimer": "Personal showcase and portfolio dedicated to the handmade creations of Cinzia Bertolucci. This website is for exhibition purposes only and does not conduct e-commerce or direct online sales.",
+    "privacyPolicy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "copyright": "© {year} Cinzia Bertolucci",
+    "followUs": "Atelier Channels",
+    "navigation": "Explore",
+    "adminArea": "Admin"
+  },
+  "adminLogin": {
+    "eyebrow": "Restricted Area",
+    "title": "Atelier Management",
+    "subtitle": "Private area reserved for Cinzia Bertolucci to manage collections, Journal articles, About section, and atelier channels.",
+    "phaseNotice": "The full Admin Dashboard (Phase 3) is upcoming. Production access is protected by Firebase Authentication with JWT Custom Claims.",
+    "backToSite": "Back to Public Website"
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overview",
+      "products": "Creations",
+      "blog": "Journal",
+      "settings": "Settings",
+      "messages": "Messages"
+    },
+    "badges": {
+      "mockMode": "Local Demo Mode",
+      "firebaseLive": "Firebase Live",
+      "portfolioPrivate": "Private Portfolio — No VAT",
+      "commercialVat": "VAT Commercial Mode"
+    },
+    "actions": {
+      "goToSite": "Go to Public Website"
+    },
+    "login": {
+      "passwordLabel": "Password",
+      "demoBanner": "Firebase is not configured: you can test the Admin Area locally right away.",
+      "demoCta": "Sign In with Demo Mode",
+      "timeoutNotice": "Session closed automatically after 15 minutes of inactivity.",
+      "errors": {
+        "invalidCredentials": "Invalid credentials. Please check email and password.",
+        "notAdmin": "Account not authorized for the Admin Area (missing admin claim)."
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Atelier Cinzia Bertolucci",
+      "title": "Management Dashboard",
+      "kpiProducts": "Catalog Creations",
+      "kpiBlog": "Journal Articles",
+      "kpiMessages": "Received Inquiries",
+      "kpiBusinessMode": "Active Mode",
+      "quickActionsTitle": "Quick Section Access"
+    },
+    "placeholder": {
+      "description": "This management section will be completed in {task}. Routing and security guards are already active.",
+      "backToDashboard": "Back to Overview"
+    },
+    "products": {
+      "newCreation": "New Creation",
+      "privateLegalNotice": "Private Portfolio Mode (No VAT): prices and promotions saved here remain strictly internal and never appear on the public website.",
+      "notifyCreated": "Creation added and synced with the public showcase.",
+      "notifyUpdated": "Creation updated successfully.",
+      "notifyDuplicated": "Creation duplicated successfully.",
+      "notifyDeleted": "Creation permanently deleted.",
+      "deleteConfirmTitle": "Delete creation",
+      "deleteConfirmMessage": "Do you want to permanently delete \"{title}\"?",
+      "card": {
+        "uniquePiece": "One of a Kind",
+        "featured": "Featured on Home",
+        "internalPromo": "Internal Promo",
+        "internalOnly": "Internal use only",
+        "edit": "Edit",
+        "duplicate": "Duplicate",
+        "delete": "Delete"
+      },
+      "form": {
+        "createTitle": "New Creation",
+        "editTitle": "Edit Creation",
+        "nameLabel": "Creation name",
+        "shortDescLabel": "Short description",
+        "descLabel": "Full description",
+        "categoryLabel": "Category",
+        "tagsLabel": "Tags (comma-separated)",
+        "priceLabel": "Reference price",
+        "salePriceLabel": "Internal promo price",
+        "internalPricesHint": "Strictly internal use (hidden from public in Private Portfolio mode).",
+        "publicPricesHint": "Visible publicly according to active commercial settings.",
+        "saveCta": "Save Creation"
+      },
+      "gallery": {
+        "title": "Multi-Photo Gallery",
+        "hint": "Automatic WebP/JPEG compression (max 10 MB per photo).",
+        "addPhotos": "Add Photos",
+        "empty": "No photos uploaded yet. Add one or more images.",
+        "coverBadge": "Cover",
+        "setCover": "Set as cover",
+        "altLabel": "Image description (alt)",
+        "errMime": "Unsupported format: upload JPEG, PNG, or WebP only.",
+        "errSize": "Image too large: maximum 10 MB per file.",
+        "errGeneric": "Error while uploading the image."
+      },
+      "ai": {
+        "title": "Atelier AI Assistant",
+        "demoBadge": "Local Simulation",
+        "notesLabel": "Quick notes in Italian",
+        "notesPlaceholder": "E.g. Hand-stitched emerald vegetable leather shoulder bag...",
+        "generateSheetCta": "✨ Generate sheet & Translate (IT/EN/RU)",
+        "generatePromoCta": "📣 Create Promo Copy",
+        "sheetReady": "Trilingual IT/EN/RU sheet populated across all 3 tabs.",
+        "copy": "Copy text",
+        "copied": "Text copied to clipboard."
+      }
+    },
+    "blog": {
+      "newArticle": "New Article",
+      "searchPlaceholder": "Search articles...",
+      "filterPublished": "Published",
+      "filterDrafts": "Drafts",
+      "statusPublished": "Published",
+      "statusDraft": "Draft",
+      "notifyCreated": "Article saved and synced with the Journal.",
+      "notifyUpdated": "Article updated successfully.",
+      "notifyDeleted": "Article permanently deleted.",
+      "deleteConfirmTitle": "Delete article",
+      "deleteConfirmMessage": "Do you want to permanently delete \"{title}\"?",
+      "form": {
+        "createTitle": "New Journal Article",
+        "editTitle": "Edit Journal Article",
+        "uploadCover": "Upload cover photo",
+        "titleLabel": "Article title",
+        "excerptLabel": "Short excerpt",
+        "contentLabel": "Full content",
+        "saveCta": "Save Article"
+      }
+    },
+    "settings": {
+      "saveCta": "Save Settings",
+      "notifySaved": "Settings saved and synced with the public website.",
+      "content": {
+        "title": "Hero & About Section",
+        "subtitle": "Customize editorial texts in IT/EN/RU and atelier imagery.",
+        "heroTitle": "Hero Title",
+        "heroSubtitle": "Hero Subtitle",
+        "heroImageCta": "Upload Hero image",
+        "aboutTitle": "About Title",
+        "aboutBody": "About text (creativity and craftsmanship)",
+        "aboutImageCta": "Upload About photo",
+        "removeImage": "Remove image"
+      },
+      "channels": {
+        "title": "Atelier Channels (1:1 Synced)",
+        "subtitle": "Enable or hide channels: every change automatically reflects in Contact and Footer.",
+        "showAdminFooterLink": "Show discrete \"Admin\" link in the Footer"
+      },
+      "legal": {
+        "title": "Fiscal & Legal Mode",
+        "subtitle": "Manage the exhibition mode in compliance with Italian and European regulations.",
+        "privateNotice": "Private Portfolio Mode active (No VAT): public prices, discounts, and promo banner remain disabled, and the mandatory exhibition disclaimer is shown in the footer.",
+        "vatLabel": "VAT Number",
+        "vatHint": "Enter a valid VAT number to unlock commercial options.",
+        "vatRequiredWarning": "Please enter a valid VAT number to enable public prices and promotions.",
+        "showPrices": "Show public prices",
+        "showPromotions": "Show public promotions & discounts",
+        "enableBanner": "Enable global promo banner",
+        "bannerTextLabel": "Promo banner text"
+      }
+    },
+    "messages": {
+      "filterAll": "All",
+      "filterUnread": "Unread",
+      "filterArchived": "Archived",
+      "empty": "No messages in this view.",
+      "badgeUnread": "New",
+      "replyEmail": "Reply via Email",
+      "markRead": "Mark read",
+      "markUnread": "Mark unread",
+      "archive": "Archive",
+      "unarchive": "Restore",
+      "deleteTitle": "Delete message",
+      "deleteConfirm": "Do you want to permanently delete the message from {name}?",
+      "notifyDeleted": "Message deleted."
+    }
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "privacyIntro": "Information notice on the processing of personal data pursuant to Art. 13 of Regulation (EU) 2016/679 (GDPR).",
+    "privacyControllerTitle": "1. Data Controller",
+    "privacyControllerBody": "The Data Controller is Cinzia Bertolucci (Atelier Cinzia Bertolucci), reachable at the email address indicated in the Contact section.",
+    "privacyPurposeTitle": "2. Purpose and Legal Basis (Art. 6 GDPR)",
+    "privacyPurposeBody": "Data voluntarily submitted through the contact form (name, email address, message, and optional creation reference) is processed solely to reply to your inquiries (Art. 6(1)(b) GDPR). No marketing newsletters are sent and no data is shared with third parties for advertising.",
+    "privacyRecipientsTitle": "3. Data Processors and Retention (Art. 28 GDPR)",
+    "privacyRecipientsBody": "Compliant cloud services are used for technical site operation and email delivery (Google Firebase for data infrastructure and EmailJS for message delivery). Data is retained only for the time necessary to handle correspondence (up to 24 months).",
+    "privacyRightsTitle": "4. Data Subject Rights (Arts. 15-22 GDPR)",
+    "privacyRightsBody": "At any time you may request access, rectification, erasure, or restriction of processing of your personal data by writing to the atelier email address.",
+    "cookieTitle": "Cookie Policy",
+    "cookieIntro": "Information on the use of cookies and local storage technologies under the ePrivacy Directive.",
+    "cookieTechTitle": "1. Strictly Necessary Technical Storage",
+    "cookieTechBody": "This website does not use advertising profiling cookies or third-party marketing trackers. It relies solely on technical browser storage (localStorage prefixed atelier_cb_*) to remember your chosen language (IT/EN/RU) and optimize catalog loading.",
+    "cookieThirdPartyTitle": "2. User-Initiated External Links",
+    "cookieThirdPartyBody": "This website includes external links to WhatsApp, Instagram, or Facebook: clicking them takes you to third-party platforms governed by their own privacy policies.",
+    "cookieManageTitle": "3. Managing Preferences",
+    "cookieManageBody": "You may clear or disable local storage at any time through your browser settings."
+  },
+  "seo": {
+    "homeTitle": "Handmade Italian Artisan Creations",
+    "homeDescription": "Atelier Cinzia Bertolucci: personal showcase and portfolio dedicated to handcrafted Italian bags and leather creations.",
+    "collectionTitle": "Collection",
+    "collectionDescription": "Explore the handmade bags and accessories collection signed by Atelier Cinzia Bertolucci.",
+    "blogTitle": "Journal",
+    "blogDescription": "Notes from the atelier, natural materials, and stories behind Cinzia Bertolucci's creations.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "Personal data processing notice under Art. 13 GDPR for Atelier Cinzia Bertolucci.",
+    "cookieTitle": "Cookie Policy",
+    "cookieDescription": "Technical browser storage and cookie notice for Atelier Cinzia Bertolucci.",
+    "adminTitle": "Admin Area",
+    "adminDescription": "Private management area reserved for Atelier Cinzia Bertolucci."
+  }
+}

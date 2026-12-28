@@ -1,0 +1,40 @@
+name: CI Quality Gate
+
+on:
+  push:
+    branches:
+      - develop
+  pull_request:
+    branches:
+      - main
+      - develop
+
+jobs:
+  quality:
+    name: Type-check, Lint, Test & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js (.nvmrc)
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "yarn"
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile --ignore-engines
+
+      - name: Type-check
+        run: yarn type-check
+
+      - name: Lint & Format check
+        run: yarn lint:check
+
+      - name: Unit tests (Vitest)
+        run: yarn test
+
+      - name: Production SPA build
+        run: yarn build
